@@ -3,6 +3,8 @@
 Fitness workout app is a professional app template that provides pre-set workout plans for
 bodybuilding, Weight Gain, Weight loss & other Fitness Workout as your bodybuilding and Workout trainer.
 
+[Here's the Step-by-Step Guide to Create Health & Fitness App in Flutter.](https://www.sevensquaretech.com/create-flutter-health-fitness-app-code-github/)
+
 **Features**:
 
 - Material mobile UI/UX design.
